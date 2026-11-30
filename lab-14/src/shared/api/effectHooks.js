@@ -12,7 +12,11 @@ import { useClient } from './client.js'
 function useRequest(path) {
   const client = useClient()
   const [attempt, setAttempt] = useState(0)
-  const [result, setResult] = useState({ key: null, data: undefined, error: null })
+  const [result, setResult] = useState({
+    key: null,
+    data: undefined,
+    error: null,
+  })
 
   const currentKey = `${path}#${attempt}`
 
